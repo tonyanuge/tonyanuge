@@ -2,7 +2,7 @@
 
 I build practical projects around systems, data, controls and workflow improvement, with an emphasis on solving real operational problems.
 
-My projects span forecasting, data analysis and workflow automation, drawing on six years of experience in regulated financial services and data-focused roles. Most start with a real problem and aim to produce something useful, testable and grounded in how work actually gets done.
+My projects span forecasting, data analysis and workflow automation, drawing on over ten years of combined experience across operations, data and business analysis, including regulated financial services. Most start with a real problem and aim to produce something useful, testable and grounded in how work actually gets done.
 
 ---
 
