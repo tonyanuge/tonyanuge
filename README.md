@@ -29,8 +29,8 @@ My projects span forecasting, data analysis and workflow automation, drawing on 
 
 ## Current Focus
 
-Technical Business Analysis across financial services, focused on requirements, process improvement, controls, data analysis and investigation workflows.
+Data governance, data quality and technical business analysis.
 
 ## Skills
 
-`Business Analysis` · `Requirements Analysis` · `Process Modelling` · `Python` · `SQL` · `Data Analytics` · `Product Analysis` · `Financial Services` · `ML / Financial Crime` · `Jira` · `Confluence`
+`Data Governance` · `Data Quality` · `SQL` · `Data Lineage` · `Metadata Management` · `Microsoft Purview` · `GDPR` · `AI Governance` · `Business Analysis` · `Requirements Analysis` · `Process Modelling` · `Python` · `SQL` · `Data Analytics` · `Product Analysis` · `Financial Services` · `ML / Financial Crime` · `Jira` · `Confluence`
