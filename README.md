@@ -16,8 +16,12 @@ My projects span forecasting, data analysis and workflow automation, drawing on 
 
 ## Private / Ongoing Product Work
 
+- **FolderOps Pro:** Private document and workflow-operations product extending the earlier DocuFlow prototype into a more complete operational platform.
+
+## Private / Completed 2026 
+
 - **TraceLogic:** Decision-governance product focused on making operational decisions accountable, evidenced, controlled and replayable.
-- **FolderOps:** Private document and workflow-operations product extending the earlier DocuFlow prototype into a more complete operational platform.
+- **FolderOps Core:** Private document and workflow-operations product extending the earlier DocuFlow prototype into a more complete operational platform.
 
 <!-- Uncomment when ALC is a working product:
 - **Autonomous Learning Compiler:** Competency-focused learning platform designed around project-based learning, evidence of capability and independent-work verification.
