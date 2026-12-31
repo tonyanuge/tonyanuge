@@ -18,14 +18,13 @@ My projects span forecasting, data analysis and workflow automation, drawing on 
 
 - **FolderOps Pro:** Private document and workflow-operations product extending the earlier DocuFlow prototype into a more complete operational platform.
 
-## Private / Completed 2026 
 
-- **TraceLogic:** Decision-governance product focused on making operational decisions accountable, evidenced, controlled and replayable.
-- **FolderOps Core:** Private document and workflow-operations product extending the earlier DocuFlow prototype into a more complete operational platform.
+## Products
 
-<!-- Uncomment when ALC is a working product:
-- **Autonomous Learning Compiler:** Competency-focused learning platform designed around project-based learning, evidence of capability and independent-work verification.
--->
+- **[TraceLogic](https://tracelogic.ie) (completed 2026, source code private):** decision governance product for regulated lending, built and tested with synthetic data through TraceLogic Ltd. It checks each decision against fixed rules, requires a person to approve it and keeps the evidence so the decision can be explained later.
+
+- **[FolderOps Core](https://folderops.com):** free document search for Windows 11, available now. Finds files by their content, including scanned pages, and suggests related documents for the user to confirm. Works offline.
+- **FolderOps Pro:** paid version, in development.
 
 ## Current Focus
 
