@@ -8,6 +8,7 @@ My projects span forecasting, data analysis and workflow automation, drawing on 
 
 ## Selected Projects
 
+- **https://github.com/tonyanuge/tracelogic-ai-decision-governance** Governance case study for an AI-assisted lending product: approval process, access roles, audit evidence and controls mapped to themes in ISO/IEC 42001 and the EU AI Act. 
 - **https://github.com/tonyanuge/mortgage-forbearance-control-analysis** Technical Business Analyst case study covering mortgage-forbearance requirements, process modelling, decision controls, Jira traceability and proposed test scenarios.
 - **https://github.com/tonyanuge/docuflow_v2** Document search and workflow-routing prototype using configurable rules, capability checks and audit logging.
 - **https://github.com/tonyanuge/AI-Visibility-Index** AI visibility checker and scoring prototype comparing how local businesses appear across ChatGPT, Gemini and Perplexity recommendations.
